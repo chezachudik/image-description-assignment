@@ -1,0 +1,8 @@
+# Never change line endings inside binary files
+*.pdf binary
+*.jpg binary
+*.png binary
+
+# Shell scripts need LF to run on macOS/Linux; batch files need CRLF on Windows
+*.sh text eol=lf
+*.bat text eol=crlf

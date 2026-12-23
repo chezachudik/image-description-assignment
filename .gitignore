@@ -1,0 +1,17 @@
+# Created by setup_env (large, machine-specific)
+.venv/
+.runtime/
+.tools/
+setup.log
+
+# Bundled AI model (~500 MB, over GitHub's file size limit)
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Files produced while testing the client
+*_download.jpg
+*_download.png
+invalid.jpg
